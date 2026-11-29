@@ -80,7 +80,7 @@ msgid "Expanded badge library"
 msgstr ""
 
 #: config/pro-upsell.php:25
-msgid "12 additional inline-SVG badges, curated preset sets and visual pickers."
+msgid "11 additional inline-SVG badges, curated preset sets and visual pickers."
 msgstr ""
 
 #: src/Admin/ProUpsell.php:80

@@ -105,9 +105,8 @@ msgstr "Biblioteca de insignias ampliada"
 
 #: config/pro-upsell.php:25
 msgid ""
-"12 additional inline-SVG badges, curated preset sets and visual pickers."
+"11 additional inline-SVG badges, curated preset sets and visual pickers."
 msgstr ""
-"12 insignias SVG adicionales, conjuntos predefinidos y selectores visuales."
 
 #: src/Admin/ProUpsell.php:80
 msgid "Coming soon"
@@ -404,6 +403,12 @@ msgstr ""
 #: src/Service/Texts.php:33
 msgid "Guaranteed safe checkout"
 msgstr "Pago seguro garantizado"
+
+#~ msgid ""
+#~ "12 additional inline-SVG badges, curated preset sets and visual pickers."
+#~ msgstr ""
+#~ "12 insignias SVG adicionales, conjuntos predefinidos y selectores "
+#~ "visuales."
 
 #~ msgid "Wkrótce"
 #~ msgstr "Próximamente"

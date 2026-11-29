@@ -105,8 +105,8 @@ msgstr "Rozszerzona biblioteka odznak"
 
 #: config/pro-upsell.php:25
 msgid ""
-"12 additional inline-SVG badges, curated preset sets and visual pickers."
-msgstr "12 dodatkowych odznak SVG, gotowe zestawy i wizualne selektory."
+"11 additional inline-SVG badges, curated preset sets and visual pickers."
+msgstr ""
 
 #: src/Admin/ProUpsell.php:80
 msgid "Coming soon"
@@ -404,6 +404,10 @@ msgstr ""
 #: src/Service/Texts.php:33
 msgid "Guaranteed safe checkout"
 msgstr "Gwarancja bezpiecznej kasy"
+
+#~ msgid ""
+#~ "12 additional inline-SVG badges, curated preset sets and visual pickers."
+#~ msgstr "12 dodatkowych odznak SVG, gotowe zestawy i wizualne selektory."
 
 #~ msgid "Wkrótce"
 #~ msgstr "Wkrótce"
