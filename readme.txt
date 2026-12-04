@@ -126,6 +126,12 @@ Badgevo does not connect to any external services. Every badge is a bundled inli
 
 Badgevo is fully translatable and ships the `badgevo.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Badgevo stores its settings (heading, selected badges, icon colour) in your WordPress database and holds no visitor or customer data; it sets no cookies, sends no email and sends no data off-site.
+
+Full details: [plogins.com/badgevo/privacy/](https://plogins.com/badgevo/privacy/)
+
 == Changelog ==
 
 = 1.2.7 =
